@@ -35,14 +35,14 @@
       "costs_paid": 532.6704909778921
     }
   },
-  "last_ts": "2026-11-30T20:45:00+00:00",
-  "matchday": "2026-11-30",
+  "last_ts": "2026-12-03T15:00:00+00:00",
+  "matchday": "2026-12-03",
   "day_open_equity": {
-    "benchmark": 98293.55741543908,
+    "benchmark": 98572.06999118421,
     "cash": 100000.0,
-    "momentum": 95352.76063033812,
+    "momentum": 95886.84282378192,
     "reversao": 99937.52891707144
   },
-  "closed": true,
+  "closed": false,
   "season": 1
 }
