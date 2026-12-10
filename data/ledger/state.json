@@ -28,19 +28,19 @@
       "costs_paid": 1067.8823396812522
     },
     "reversao": {
-      "cash": 99937.52891707144,
+      "cash": 99938.64011509904,
       "positions": {},
       "entry_price": {},
       "peak_price": {},
-      "costs_paid": 532.6704909778921
+      "costs_paid": 562.993966920051
     }
   },
-  "last_ts": "2026-12-08T20:45:00+00:00",
-  "matchday": "2026-12-08",
+  "last_ts": "2026-12-09T20:45:00+00:00",
+  "matchday": "2026-12-09",
   "day_open_equity": {
-    "benchmark": 97231.85571260007,
+    "benchmark": 97455.34081617765,
     "cash": 100000.0,
-    "momentum": 95192.40151974763,
+    "momentum": 95187.56621383072,
     "reversao": 99937.52891707144
   },
   "closed": true,
