@@ -28,21 +28,30 @@
       "costs_paid": 1166.2208435082346
     },
     "reversao": {
-      "cash": 100464.38286057595,
-      "positions": {},
-      "entry_price": {},
-      "peak_price": {},
-      "costs_paid": 608.787033999952
+      "cash": 49674.657763185125,
+      "positions": {
+        "NVDA": 180.0147111597547,
+        "TSLA": 66.0546056663658
+      },
+      "entry_price": {
+        "NVDA": 141.2741205062866,
+        "TSLA": 383.7453714324951
+      },
+      "peak_price": {
+        "NVDA": 141.2741205062866,
+        "TSLA": 384.2300109863281
+      },
+      "costs_paid": 624.0209047550183
     }
   },
-  "last_ts": "2026-12-28T20:45:00+00:00",
-  "matchday": "2026-12-28",
+  "last_ts": "2026-12-29T20:15:00+00:00",
+  "matchday": "2026-12-29",
   "day_open_equity": {
-    "benchmark": 98642.53169851085,
+    "benchmark": 99108.28677892494,
     "cash": 100000.0,
-    "momentum": 97111.7866327633,
+    "momentum": 97357.05181203091,
     "reversao": 100464.38286057595
   },
-  "closed": true,
+  "closed": false,
   "season": 1
 }
